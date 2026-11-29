@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-29",
+  "issue_no": 145,
+  "briefing": "국내 가상자산 거래소와 금융기업의 대규모 개인정보 유출 사고가 연이어 발생하면서 금융 부문 보안 위험이 심화되었다. College Board 해킹에서 확인된 AI 기반 공격 기법은 사이버 위협의 고도화를 보여주며, 정부는 AI 시대 개인정보보호법 개편을 추진 중이다. 라우터 등 소비자 기기의 광범위한 명령 주입 취약점과 오픈소스 소프트웨어 결함은 공급망 보안 위험을 가중시키고 있다.",
+  "keywords": [
+    "#AI기반계정침해",
+    "#가상자산거래소침해",
+    "#개인정보대량유출",
+    "#라우터명령주입RCE"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "금융보안원 가상자산 해킹 피해 12조원",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41ck8wRWpJSlE1NFAtZGVEOHBOQXFjajlnMmw0UU5HUHgwdGRJWU80cGpMa2w2WVJzTldKZlpsM2o4bVcyT3k5RWdlX2hhcVlNMTRjYkVzNGN1TDlOUTBuQlBpanZDZnBNYzF5Vm1POGJJUQ?oc=5"
+    },
+    {
+      "n": 2,
+      "title": "이나인페이 해킹으로 25억원 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209798"
+    },
+    {
+      "n": 3,
+      "title": "미성년자 개인정보 직접 삭제권 추진",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OYVdQMG1sNnJ0Q1oxby1vNDlrcnFJVzNxWHBlMDdSVEFKNjZVVmJLeTdndWV3WWVrQkNXYTlVeUpUVzFFX0dweFNFWUNad2kzaWZBeFZB?oc=5"
+    },
+    {
+      "n": 4,
+      "title": "AI 시대 개인정보 보호체계 개편 추진",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RU5VSUZoYUIxNVJDV0ZncVZMVFgtZ2VUdmNYVFZ1SEREUHFHTjZEQlBxNGptYmg2ZXdaYzBaYTNjNVRSaDl0djdrYUo4eUhyQV8zUFlNUVZLVmUxWnZQR3oyLW91MGs?oc=5"
+    },
+    {
+      "n": 5,
+      "title": "한전 두 달 연속 유출로 정부 조사 착수",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tdmQwTmxMbEgtUEF3LTVZYzVWOVBVbzJYNmhkZzd2cWN5MzZ2ZkhoWnRyTEpEVkgzX1AxZ2NoV0pGR21POTAwSEt5NHJjTGtWbGxxd3Q5TUZyVzA5?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "College Board 계정시스템 해킹 확인",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    },
+    {
+      "n": 7,
+      "title": "일본 마넥스증권 112만 건 이메일 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209814"
+    },
+    {
+      "n": 8,
+      "title": "Cacti 저장형 SQL 인젝션",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209819"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-138004",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138004"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-138005",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-138082",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-138090",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-138091",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-138119",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138119"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-135691",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135691"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-135695",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135695"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-138154",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138154"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
