@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-30",
+  "issue_no": 146,
+  "briefing": "한국 금융 기반시설을 겨냥한 해킹이 이어지며 올해 개인정보 유출도 2배 급증해 정부가 AI 해킹 집중점검을 추진한다. 동시에 PaperCut, D-Link, Tenda 등 엔터프라이즈 기기의 원격코드실행 및 인증우회 취약점이 대거 공개되어 악용되고 있다.",
+  "keywords": [
+    "금융기반시설해킹",
+    "개인정보유출급증",
+    "AI해킹",
+    "RCE취약점",
+    "라우터OS명령주입"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "한국거래소 해킹으로 138명 정보 유출",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xYklBV3FvTWhaQUlNaHAxYWpfQVpzakx2UW5xNDg4WFl1ZEZ2XzVScWFyOEV5bWdmWDFaWXNxMUs1ejZza19FNHd2SQ?oc=5"
+    },
+    {
+      "n": 2,
+      "title": "개인정보 유출 2배 급증에 정부 집중점검",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MdHF2TEoxQ3lrNmd6TGxFSk43emhoTXlRck5kTGNvLTNkNmVlekxrT2s4Zm9qeTNPUldVbXFHRC1kWkxad1hHczRaQWJ6ZkluSnZYYUFrN0NaMU9RVUhta9IBeEFVX3lxTE5nQWxLazJVc1ExTl9mNFRNTG9WcXo0Xzk2Tl93Z011MHFmQTRXbi1pZ2lLQ1BDNkItUGw0R25hSG9HazZDeUgwckd5OTQzNGdmdmVyd0hOaVgzY3ltcXhlTWlMVEtXVVBvaHhOcTQ2ajQ5cWh1a3RaSg?oc=5"
+    },
+    {
+      "n": 3,
+      "title": "금융사 5곳 중 1곳 정보보호 D등급",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSERoUXdGamxQb0pxVFB5QnFfWUs5bEd6cDVYbklNM1pxOWxtdUg1eXFDVXo3OXRfQm96V2g2bmxRbk5wMGdaMDhSOXR4QUFHa1NDeHVsU0RQcUp4ZW81MWlqa01NV3hOSmd6SmR4ZVYtSXlMTGpyZnpueEVWSkhwcQ?oc=5"
+    },
+    {
+      "n": 4,
+      "title": "다나와 해킹으로 이름 아이디 전화번호 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209832"
+    },
+    {
+      "n": 5,
+      "title": "정통망법 시행에 SNS 규제 우려 확산",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hal9lMXRaOGFlNGtDN1g5ME5jZ0ZLWldOVUtnTWhXT0hsS3Rnb2l5bUwzblZpbkVnUnJnY29MVUFUNmtydVpyOFFsODJzU2Y5UXdnWERTVHRTZmQxZmtPblNjMA?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "CVE-2026-82078",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82078"
+    },
+    {
+      "n": 7,
+      "title": "CVE-2026-81578",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81578"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-138165",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-138223",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-138225",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138225"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-138226",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138226"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-138227",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-138274",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-138278",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-138279",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg"
+  ]
+}
