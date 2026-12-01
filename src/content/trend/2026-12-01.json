@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-01",
+  "issue_no": 147,
+  "briefing": "국가 지원 해킹 조직이 AI 기반 침투 테스트 도구 ARTEX를 악용해 금융기관을 대규모로 공격하고 있다. 한국 금융권에서 금융투자협회, 저축은행, KT스카이라이프, 인터넷우체국 등에 대한 연쇄 침해가 발생하며 대규모 개인정보 유출이 이어지고 있다. 에이전트형 공격 도구와 임베디드 디바이스 취약점 악용이 증가하면서 금융 인프라와 IoT 환경에 대한 위협이 심화되고 있다.",
+  "keywords": [
+    "AI기반침투테스트악용",
+    "금융기관개인정보유출사고",
+    "에이전트형공격도구",
+    "국가지원APT공격",
+    "라우터임의코드실행취약점"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "ARTEX 해킹 전세계 금융권까지 피해 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209859"
+    },
+    {
+      "n": 2,
+      "title": "금융투자협회 해킹 고객정보 16명 유출",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vOVlUUnE0TVFSRUJ4QWVRQjhNVXFmdmtuT19ZXzNleWd2UkRGbUdONm0weng3TjhYdFlhck9UWVpuaFlBZmJ3dS1HX19wajlrNzNKQktEU2kyZWVmT01oTzMxNFktTjRDTnBjZUpxd9IBc0FVX3lxTE1YMWNtQmJadF9OZG9nUjQtczkxRkRrYkVHblNHWkxVZmFlOG55ejNGMUNfeG94QnBaaElia3NIa0g3OEVNdmxzR3R3cXdvSWN3R0UxZTBDek5iaUZqb3J3Ny0wc0hOcXdScFRqRDZaTmpNdlE?oc=5"
+    },
+    {
+      "n": 3,
+      "title": "저축은행 6곳 정부 점검창구에서 연쇄 침해",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdnpCOGUxUFFHTjl4b3d5M2FjY1F0Vk5NV1hKbTBmR2pkQXU2RVM0cHlqN2xFcFA3b09iYmdjek5nTXNadXg2Qms4ZnQ1cnM0V3k1VkdpNFpnN25fZFdNR05iOGd1N2ps?oc=5"
+    },
+    {
+      "n": 4,
+      "title": "가나 은행권 수십 곳 사이버공격 피해",
+      "url": "https://therecord.media/ghana-cyberattack-financial-system"
+    },
+    {
+      "n": 5,
+      "title": "인터넷우체국 개인정보 11만여 명 유출",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93WXhhUlpUajBkM1RqSHFLR3FtMUtVNll6SG12M0lXR2cwbTdsVW00UDQ4VnByUXBwV0ZEc2FHdDY3ODdLTXk2aHZseVAwbjVKWlM4bkxnaE56SVNLdDRvSldTVW8?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "개인정보위 쿠팡 과징금 1조원대 임박",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45blM1a3lrQ2pnbDZ3UnZKMktscjdHZWl1Zjd4akEtcE9mTWpOUkk3eW51VXFldTVCbVNXUTBuSzNONGdycHQyXzZhbWpFWEJIR3daTldBNlItMjJnM29lY3llSS1xMlBaOEFidA?oc=5"
+    },
+    {
+      "n": 7,
+      "title": "KT스카이라이프 해킹 7만여 건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209852"
+    },
+    {
+      "n": 8,
+      "title": "에이전트형 공격도구 악용 경고",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    },
+    {
+      "n": 9,
+      "title": "안드로이드 뱅킹 악성코드 확산",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-125160",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-138361",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138361"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-138362",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138362"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-138365",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138365"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-138366",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138366"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-138391",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138391"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-138407",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-138417",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138417"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
