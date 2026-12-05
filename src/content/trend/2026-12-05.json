@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-05",
+  "issue_no": 151,
+  "briefing": "AI 에이전트 도입(79%)이 급속화되고 있으나 보안 준비(2%)는 현저히 부족하다. 금융권 연쇄 침해와 함께 프롬프트 주입·자율 공격 에이전트·AI 기반 RAT 등 고도화된 자동화 공격이 현실화되고 있다. 취약점 무기화 시간이 24시간 이내로 단축되는 반면 기업 조치 지연은 43일로 늘어나면서 공격과 방어 간의 시간 갭이 심화되고 있다.",
+  "keywords": [
+    "AI에이전트",
+    "프롬프트주입",
+    "자동화공격",
+    "금융정보유출",
+    "취약점무기화"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "Perplexity 겨냥한 자율 AI 에이전트 2개사 침해",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+      "n": 2,
+      "title": "산업은행 퇴직연금 정보 유출 정황 포착",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqc09CWmdWVjBDQVVFc1VvUGU4S0d2eWEzSmZoYVJPcWpQNXhSME9RWEJPYUdZSGVVM2lldjFKekpnZkJrWlpKZ1A5b3Fsem11aVZuZHJ2dTdxS0RNQWxIWtIBeEFVX3lxTFBCRncwc0xiYWdtZEhaYmJ4bUpyWmswNGtDVVV6RTdsQ2JkSkJpOGRUcFFac3FnVU41anJ5WFp5T2lwNGh0MkVwVDVHZUNnUTg5bVV1YVk0UGU1YU5VVXVqczhJZ05uZGI4dC1ES09YcGtIQ0NEUHFEWQ?oc=5"
+    },
+    {
+      "n": 3,
+      "title": "KISA AI 취약점 무기화 24시간 조치 43일",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209922"
+    },
+    {
+      "n": 4,
+      "title": "AI 에이전트 도입 79%인데 보안솔루션 2%뿐",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209909"
+    },
+    {
+      "n": 5,
+      "title": "금융위 망분리 완화 이어 취약점평가 의무화",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVVVwNHIwanV5cDNFOVBQX2JpVWZ6THdJWmhndzBKQmhMZGwtV1J1YnE3VjcwNkFpTC1wYUZMVUJyWWUwMlJPVlJ2UWF4LWhIcVhnSnlVOVZWa2JodDRndFpRYmhaWTV3MXpoN2530gFyQVVfeXFMTlJTck5NLWdlNTM1UjBtMXAtNDF5T3NycEZsTE9PekFOZW1zV3puT0tEV3d4NFB5V0lCSlJWWXhvX2JCanJsU0xOT0o1ZzU5cGR6SHU1RlNpalp5VjM4Wjg3V2Zwa0lhSFlDZ2pyTVR5a0N3?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "금감원 특별대응 2단계 긴급점검반 투입",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42WFJoQTlvaURjdXdIZDJLdW5ZWUZpTzZfRE5MNF9JX3ljU1FXd2lEc3hUQXU5MlBwY3hqWV9iajlNWjMzMHEtUFE0cldpR3ZoT3B5ejZwMFM3NGZQZTRJNWdYVW4?oc=5"
+    },
+    {
+      "n": 7,
+      "title": "기업 AI 솔루션 스펙트라 해킹 고객정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209942"
+    },
+    {
+      "n": 8,
+      "title": "M365 Copilot 제로클릭 탈취",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+    },
+    {
+      "n": 9,
+      "title": "ARTEX 폐쇄 후 콘솔 7596개 확산",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    },
+    {
+      "n": 10,
+      "title": "Neural Override AI 기반 RAT",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-48710",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-48710"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-49869",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49869"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-82329",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82329"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-9586",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-9586"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-83548",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83548"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-83549",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-83549"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-87887",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
