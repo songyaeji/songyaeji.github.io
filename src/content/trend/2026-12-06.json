@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-06",
+  "issue_no": 152,
+  "briefing": "정부가 금융권 보안 강화를 위해 과징금 기준을 강화하고 2027년 정보보호예산을 44.9% 증액해 AI 악용 사이버 공격 대응에 1750억원을 투입하고 있다. AI 에이전트 안전성 기준 마련 과정에서 프롬프트 인젝션 공격 대응을 핵심 과제로 정해 신기술 기반 보안 위협 대응 체계가 정비되고 있다. 미국 증권사 개인정보 대량 유출과 다양한 플랫폼 취약점 악용이 증가하면서 국내외 금융권 보안 위협이 심화되고 있다.",
+  "keywords": [
+    "AI에이전트",
+    "프롬프트인젝션",
+    "금융개인정보유출",
+    "금융규제강화",
+    "원격코드실행"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "과기정통부, 2027년 정보보호예산 5265억원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209991"
+    },
+    {
+      "n": 2,
+      "title": "정부, AI 에이전트 안전성 기준 마련 나선다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209990"
+    },
+    {
+      "n": 3,
+      "title": "영국 정부, 병원과 학교 랜섬웨어 송금 금지",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    },
+    {
+      "n": 4,
+      "title": "국회, 해킹 과징금 강화 입법 착수",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EdmlxMnlYTS16dGFkSkg0X1duTDZYV2M0aFdIRVN4YXN2WFNhRkxyRl9QM1UzdEgtVi1RcmtSWng3UklUOFk2MHYwN0NRMnpoczdBaFFPc1NaVXpkdzMwQdIBYEFVX3lxTE1EdmlxMnlYTS16dGFkSkg0X1duTDZYV2M0aFdIRVN4YXN2WFNhRkxyRl9QM1UzdEgtVi1RcmtSWng3UklUOFk2MHYwN0NRMnpoczdBaFFPc1NaVXpkdzMwQQ?oc=5"
+    },
+    {
+      "n": 5,
+      "title": "미국 증권사 오세익웰스 333만명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209925"
+    },
+    {
+      "n": 6,
+      "title": "알뜰폰 프리텔레콤 고객 5만7731명 정보유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971"
+    },
+    {
+      "n": 7,
+      "title": "금감원, 대출중개법인 AI 해킹 대응 주문",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209988"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-58072",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-145672",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-144988",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-144990",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-144994",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-145650",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-144937",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-144991",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-144993",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-142640",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
