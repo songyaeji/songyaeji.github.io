@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-07",
+  "issue_no": 153,
+  "briefing": "미국 금융보험사 프린시펄의 시스템 장애와 국내 이커머스·금융정보서비스의 개인정보 대량 유출이 발생했다. 한국은 개인정보보호법 위반 과징금을 최대 10%로 상향하고 개인정보 전송요구권을 2027년 2월 전 산업으로 확대하는 규제 강화를 추진 중이다. Edimax 라우터와 NebulaGraph, Memphis 등 임베디드·오픈소스 소프트웨어에서 공개 익스플로잇이 존재하는 원격명령 주입 및 미인증 접근 취약점이 대량 발견되었다.",
+  "keywords": [
+    "금융보험사시스템마비",
+    "개인정보대량유출",
+    "개인정보보호규제강화",
+    "의료정보민감성유출",
+    "임베디드기기RCE"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "프린시펄 파이낸셜 사이버공격에 전체 시스템 마비",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+    },
+    {
+      "n": 2,
+      "title": "개인정보보호법 과징금 매출액 10%로 상향",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RbWkzU1lybmVkZTYzV1VvNi1DQ1poSks1UzcyRElxVmhlQjJ6aXY5U1NfLUI0RHQtWDIwUHhpS2dLVjJCNzNSakx6ZWtMQ2t0Q0RTLUR5MnNKQW16em1sU1BuRC0?oc=5"
+    },
+    {
+      "n": 3,
+      "title": "11번가 이용자 7485명 개인정보 유출",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sUWVhdWlzdWJKT1llU2VObDVkOVBUdjdpWFJ0b3pvU3B3SHN2N05NU2Y1X3dPZ3B1cnV3QmJ2M1VKMkkyaURLVkg2T3RVZw?oc=5"
+    },
+    {
+      "n": 4,
+      "title": "개인정보 전송요구권 2027년 2월 전산업 확대",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FRVAxdHEwdVNVcUI1VzlKbi0zYVVYYWprcWMyQzdjYWZOaFJzSkM4YVA1YzZoalJwYUlFbUpEQnRMSDBWVVg5b0tWRFRYVFZzX3ZoQzlKUGlRMHpGd2JJRjJrTTB2ZGvSAWxBVV95cUxPdVh0b2VVT0NpT1lOeTVzcVdIdDNUQUoxSzctMUljNlhjUDJNX1VYNXQwT3ItQ1JnLTctOElGLWxXOTRBTWlXb2o5SFB1V1JQWmdDOVJDaGRKa3BXN1NnRG9DSVlfVjdZcldNOUg?oc=5"
+    },
+    {
+      "n": 5,
+      "title": "금융보안원 침해조사팀 쇄신 후속 2배 확대",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUjEyR2pLUlVJOWtrLXktVVVwUjRnVDRVZzhpcVZaYi1uck5pczhKb2pMcGM4MFUzaHUzSV9rTjF0VmJtQ045RnFtdjI0QU92N2dlYVBFYmZsTDZGM0dTdmp1d0RQLTNURWVr0gFwQVVfeXFMTlZKODlmMG55bnA5d0xqUDJMQ01zSXhYdkQzWG1EVXB3MTFBUmg1N3N0RDJKMl9xUHRrU1R5Tm5nZ21JWmN5Ymg1cHJBTDRxZWdkQnRvZ21RTXprLVhfaWxiYV82WEtTTVBWakpJYnIweg?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "옴니커넥트 해킹으로 마인드게이즈 민감정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209993"
+    },
+    {
+      "n": 7,
+      "title": "에프앤가이드 금융정보 서비스 4종 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210008"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-145767",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-145768",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145768"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-145769",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-145770",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145770"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-145771",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-145810",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-145825",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-32985",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32985"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-145811",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-89272",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89272"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
