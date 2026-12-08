@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-08",
+  "issue_no": 154,
+  "briefing": "LLM 기반 AI 에이전트를 활용한 자동화 공격이 미국 연방 기관을 포함한 핵심 기반시설을 표적으로 삼았으며, 국내에서도 ARTEX 등의 AI 침투 도구 활용 사례가 적발되었다. 금융사·클라우드·호텔 등에서 개인정보 유출이 연쇄적으로 발생하고 있으며, 금융 보안 위반 과징금이 매출액의 3%로 상향되는 법안이 국회 심사 중이다. 라우터·IP 카메라·원격제어 소프트웨어 등 소비자 기기에서 명령 인젝션·버퍼오버플로우·XSS 등 다양한 취약점이 광범위하게 발견되어 제조사의 긴급한 패치가 필요하다.",
+  "keywords": [
+    "LLM기반에이전틱공격",
+    "ARTEX침투도구",
+    "개인정보유출사고",
+    "RCE취약점",
+    "클라우드침해"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "AI 에이전트, Apereo CAS 침해 MFA 9천개 탈취",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    },
+    {
+      "n": 2,
+      "title": "NHN클라우드 광주 리전 해킹에 ARTEX 연관 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210023"
+    },
+    {
+      "n": 3,
+      "title": "FBI, ARTEX 등 AI 자동화 공격 경보 발령",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210056"
+    },
+    {
+      "n": 4,
+      "title": "금융사 해킹 과징금 매출 3%안 국회 심사 돌입",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5TUZydUhoc3BPdzhYVU1LVWFlUk56alNzbnNrODdGemYtX3BvcjZFY25NXzY3U2FRNE9TVEtwUER4eDJOMUt5QjRUMU9idkg3UTJfTEJuUzFCakNiUEVOYzdSSGtKVlZDV3d30gFvQVVfeXFMUDUwOG9kUWItNkhhVXo1ZDVMNzNUeEZ2d2lXXzI2bzZ0XzlZaXR1a1JGMHRtTzVqNTFwWjVhT2VRSV9ka2VsUks5OVpOSjBhbkhyNVNJM2hUVDhJTWwwSldUU0l5RVhSMkxKamt2UGpV?oc=5"
+    },
+    {
+      "n": 5,
+      "title": "메타엠 해킹, 임직원 로그인 정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210041"
+    },
+    {
+      "n": 6,
+      "title": "페이소프트 해킹, 6694명 카드정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210058"
+    },
+    {
+      "n": 7,
+      "title": "파르나스호텔 두 번째 침해, 식음 예약정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210059"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-145693",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+    },
+    {
+      "n": 9,
+      "title": "암호화 시스템 취약점 발견",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2FMUDlpNzlNTEhybmFxbURrRTNob3hvQWUxR010X1dxS3ktdGRzNzIxVHVQVWt6NjlZOWMzbl84d211WWh5SnNqREZJNkRXV1lVVVNYZHpaOHp2RWpfSDBJQ29qTFBCN0IxaTFaSm9CMTdKVEdBLVAyZThWWmpONGhzZkRQd1JRbW9Pdzl4aDZIbkhHZjBIeA?oc=5"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-97388",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97388"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-145858",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-125690",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-145892",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-145893",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145893"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-145894",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145894"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-145861",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145861"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-145875",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145875"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
