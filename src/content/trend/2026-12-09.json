@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-09",
+  "issue_no": 155,
+  "briefing": "한국 금융·전자상거래 플랫폼에서 개인정보 유출 사건이 집중되고 있으며, NHN페이코(606만명), 현대카드(80만명), 한국예탁결제원 등에서 대규모 정보가 유출되었다. AI 코딩 에이전트의 간접 프롬프트 인젝션 공격으로 Git 저장소가 대량 탈취되고, Microsoft Exchange의 제로데이 취약점이 실제 악용되는 등 신형 위협이 활동 중이다. 금융 당국이 AI 보안 위협 대응 가이드라인을 발표하고 스테이블코인 규제를 강화해 금융 시스템의 보안 체계를 개선하고 있다.",
+  "keywords": [
+    "간접프롬프트인젝션",
+    "개인정보대량유출",
+    "금융기관해킹",
+    "Exchange제로데이",
+    "AI보안위협"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "NHN페이코 회원 606만명 정보 유출",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSMXZwOThFYVB0UU94aFp4T25NbnhyaTVmSEdaX1JlWno1Tk54ckU4ay1zWUFGMkg3YWZNRDBUclVuZnVWVzlrUG5xU0lzcWJWZWNsaTRNV3BUWjljc0VWOFp0SzhYRFFV?oc=5"
+    },
+    {
+      "n": 2,
+      "title": "현대카드 가맹점주 80만명 정보 유출",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40bTUxekZnRzVBeHlEMURjY2ppYzhfM0s3VGpGMEZ3R3BHeTdHdWdWWlRTb2lWUHJjTUdVNmVCejdhZnZsTjVKdFBMMA?oc=5"
+    },
+    {
+      "n": 3,
+      "title": "금융위 프런티어AI 보안위협 대응 가이드라인",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13VE5ib2xuS01RUDlYcDdlNVBYbTNNQ1l3enlHOFlSU0tkZVRZdDRmWDhzaTJfQnA1cWttUVJlRi15NFNTVGJrT1dzSXplLUkxUF80dUllY1Fla1RQOVhYcjVMOTVXdEF6VTNQSExSX0FzMk5hNFowWlR3?oc=5"
+    },
+    {
+      "n": 4,
+      "title": "원화 스테이블코인 발행업 인가제 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210075"
+    },
+    {
+      "n": 5,
+      "title": "LF몰 고객정보 7개 항목 유출",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81aDBuaW9EdGRvcE5SalFVUmQyQmhmeHVtcEFram5PWDR2b1V0SWNoMGhwVWluTmpjRWhuWmktWnZqRzlLNFc3UV9yRTQxZ2stSWFSRnBvTTllQjTSAWBBVV95cUxOMWhXVFpxaUpOa3FQUFpKdG5QRFZqRXVRUldjdV9sV09laVdmeHRWS3U0QmRyUWEya2hEa2FESjdOM3VrT0VVUXBBa0RMMjlCYld2M3R1TDRFVFFVbjhlcDI?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "대웅그룹 임직원 거래처 정보 유출",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTRngzS2dCeEUwREdoSHNaUDdPa2Y3QlFpN043QWZtUllRcVZzSmFRd1AtRlg2ZGxrOHZnU3VWVDRfWHlKZU5JQzVfZXB4YUUtb1BKdU9JdEQxbWhTSVVpTVE5SFdWbzhRVkRxcG1QcDXSAXRBVV95cUxQTE5WREFxWk95U21zcWlJb1lKd3RGRmF3TUdXcEd0Qjl3UF9UUkVpNXVLYUNLS0lwTUlud1JWeC1ybTY4M3g3N0ZCZ0pTVG9fOF8zZi10RnRqdC1tM1E0dnBZMDhmTEZhQlpnbmU0Y2IwWUlrMA?oc=5"
+    },
+    {
+      "n": 7,
+      "title": "한국예탁결제원 해킹 주주정보 유출",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xa1hDc3E3MjBVT3dJMkE4QXE0ODI3NHJ5ZEhqUkFla1ZoUkNmSWdrZzNhckx0NTFtZkRyS2d2THFqczd3Rjg3ZTlDRnZUS1NrYUZYdV9RNUpKYjDSAWBBVV95cUxPN3AtNkNRbTl6cWJ6a2ZQMkZzNFdFOFczU1JCekNiRGZTei1TTlBBc09yY0tHSENvR3ZJUVlTcXdsNld0VE00c0g5anYzZDVqcFFBTHJjN2V1MWVaNjlab2s?oc=5"
+    },
+    {
+      "n": 8,
+      "title": "Exchange Server 제로데이 취약점",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
+    {
+      "n": 9,
+      "title": "Windows 등 다수 제품 월간 보안패치",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+    },
+    {
+      "n": 10,
+      "title": "AI 코딩 에이전트 간접 프롬프트 인젝션",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-75650",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75650"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-81963",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81963"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-86218",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86218"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-85880",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85880"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-129558",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129558"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-129559",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129559"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-129560",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129560"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
