@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-14",
+  "issue_no": 160,
+  "briefing": "대형 개인정보 유출 사고와 AI 자동화 해킹 도구의 활용이 동시에 급증하고 있다. 중국 연계 조직의 제로데이 악용과 부트킷 침투, 금융권 60억원 규모의 무단이체 피해가 보안 위협의 심각성을 드러냈다. 미처 패치되지 않은 다수의 제로데이 취약점이 광범위하게 노출된 상황에서 긴급한 보안 대응이 필수다.",
+  "keywords": [
+    "AI자동화해킹",
+    "대형개인정보유출",
+    "제로데이악용",
+    "온라인뱅킹송금변조",
+    "관리자계정탈취"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "롯데온 해킹으로 714만명 정보 유출",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yaVlJYjV2UEQzaEhhWVdJTkRLbmlka2NoU1lxRkJzdGIyZ1NHSldSMUo0Sy1OTXd1N3FsU3BZZ2gyTHp4MnItY3V1Q25JRWNZTjh4QkJxQmxnNXhXTC15NTBCS0p2Z044bDJzdE5B?oc=5"
+    },
+    {
+      "n": 2,
+      "title": "한국 사이버안보전략 미국과 이행방식 차이",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210212"
+    },
+    {
+      "n": 3,
+      "title": "중국 연계 조직 SharePoint 제로데이 2개월 악용",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+    },
+    {
+      "n": 4,
+      "title": "악성 Chrome 확장프로그램 온라인뱅킹 송금 변조",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+    },
+    {
+      "n": 5,
+      "title": "전자금융 사고 늑장보고 과태료 1천만원 추진",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DdWVUVFJGUzVnSmxyZEE2b3FURHlXUk9pSTY3WGs4SGNKUTdUYzNJNWhPUlh6bXpjSDdENVZGSnk1ZzRiRjI5N0MxNzFkRUNTMEVVSDBFSQ?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "중소 금융사 40곳 침해 60억원 무단이체",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210186"
+    },
+    {
+      "n": 7,
+      "title": "화장품 쇼핑몰 935 16만명 정보 탈취 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210173"
+    },
+    {
+      "n": 8,
+      "title": "IIS 제로데이 긴급 패치",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+      "n": 9,
+      "title": "F5 BIG-IP APM 제로데이 취약점",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-105519",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-84869",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84869"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-42018",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42018"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-140097",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-85706",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85706"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-150421",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-150454",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-150458",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
