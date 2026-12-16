@@ -141,6 +141,26 @@ export const picks: Pick[] = [
       '금융보안원 레드팀(RED IRIS)이 발간한 망분리 우회 분석 리포트. 망분리 우회가 단일 취약점이 아니라 구조적 문제와 다수 취약점의 결합으로 발생함을 공격자 관점에서 프로파일링하고, 가상 캠페인으로 근본 원인과 대응 방안을 제시한다. 금융권 망분리 규제 완화 국면에서 위협 모델링의 기준 자료가 된다.',
   },
   {
+    name: '2026 국가 사이버안보 전략 — 국가안보실',
+    category: 'article',
+    trendRef: '2026-12-14',
+    date: '2026.12',
+    link: 'https://www.kisa.or.kr/401/form?postSeq=3817',
+    tagline: "사이버 안보 분야 최상위 지침서 — '국민 안심 사이버안보 기본사회 구현' 비전과 4개 장",
+    reason:
+      '국가안보실이 총괄 조정하고 국정원, 과학기술정보통신부, 외교부, 국방부가 합동으로 마련해 2026년 12월 10일 발표한 전략이다. 수립배경, 비전과 목표, 전략과제, 이행의 4개 장으로 구성된다. 침해 전에 위협을 선제적으로 탐지하고 차단하는 체계, 민관군 협력과 군 사이버 작전 역량 강화, 국가 차원의 사이버보안 인공지능 모델 개발을 과제로 담았다. 국가주요기반시설은 디지털 자산을 전수조사하고 상시 모니터링과 공동 대응으로 보호와 복구 체계를 강화한다. KISA 게시물에 국문과 영문 전문 PDF가 첨부돼 있다.',
+  },
+  {
+    name: 'NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence — The White House',
+    category: 'article',
+    trendRef: '2026-12-14',
+    date: '2026.12',
+    link: 'https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19',
+    tagline: '연방기관에 인터넷 노출 IT, OT 시스템 목록 30일, 위험 평가와 불필요한 노출 제거 90일 기한을 건 대통령 각서',
+    reason:
+      '2026년 12월 11일 서명된 국가안보 대통령 각서다. 연방 민간기관은 30일 안에 인터넷에 노출된 IT, OT 시스템 목록을 만들고, 90일 안에 시스템별 위험 평가와 함께 운영상 불필요한 인터넷 노출을 없애야 한다. 고영향 시스템 식별과 심층 취약점 스캔 기준은 60일, 노후 시스템 교체 로드맵은 12개월이 기한이다. 선의의 자발적 취약점 신고와 사고 신고에는 법무장관 등이 집행 재량을 쓰고, 60일 안에 시정 기한과 조건부 민사 벌금 감면 정책을 만들도록 했다. 국가안보보좌관에게는 30일 안에 연방 사이버 사고 보고 개선안을 마련하고 PPD-41 전면 검토에 착수하도록 지시했다. 이행 감독은 국가사이버국장이 맡는다.',
+  },
+  {
     name: 'Vulnerability Discovery and Exploitation Trends in the AI Era — Google Threat Intelligence Group',
     category: 'article',
     themes: ['supply-chain', 'agent-sec'],
