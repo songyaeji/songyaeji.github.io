@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-16",
+  "issue_no": 162,
+  "briefing": "전 세계적 AI 악용 해킹공격 확산에 따라 국내 금융권 연쇄 침해사고가 발생했고, 국가 사이버 위기경보가 '주의' 단계로 상향 조정되었다. NHN클라우드 GPU 드라이버 취약점 침해로 기아·페이코·SK텔레콤 등에서 1,000만 건대의 개인정보가 유출되었다. Kryptos Logic의 제로데이 공급, Zotero 패키지 공급망 공격, IoT 기기 취약점 PoC 집중 공개 등으로 공격 수단의 고도화가 가속화되고 있다.",
+  "keywords": [
+    "AI악용해킹",
+    "제로데이공급망",
+    "개인정보유출사고",
+    "금융권침해사고",
+    "PythonPyPI공격"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "Kryptos Logic, Predator에 제로데이 공급",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+    },
+    {
+      "n": 2,
+      "title": "금감원, AI 해킹 대응 디지털금융보안국 신설 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210257"
+    },
+    {
+      "n": 3,
+      "title": "AI 해킹 확산에 사이버 위기경보 '주의'로 상향",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148000"
+    },
+    {
+      "n": 4,
+      "title": "NHN클라우드 침해 피해 기아 SK텔레콤까지 확산",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147991"
+    },
+    {
+      "n": 5,
+      "title": "호주 Woolworths 사이버공격 피해 1.8억 호주달러",
+      "url": "https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html"
+    },
+    {
+      "n": 6,
+      "title": "Zotero MCP 서버 공급망 공격으로 악성코드 유포",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+    },
+    {
+      "n": 7,
+      "title": "아이스크림미디어 45만 건 유출에 17.2억 원 제재",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12700"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-76461",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76461"
+    },
+    {
+      "n": 9,
+      "title": "중소기업 사이버보안 역량 강화 공동성명",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
+    },
+    {
+      "n": 10,
+      "title": "주간 랜섬웨어 다크웹 동향",
+      "url": "https://asec.ahnlab.com/en/97151/"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-150795",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-151104",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-151105",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151105"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-151106",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151106"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-151116",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-151118",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151118"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-151156",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
