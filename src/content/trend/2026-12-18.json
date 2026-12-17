@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-18",
+  "issue_no": 164,
+  "briefing": "AI 기반 공격과 제로데이 취약점 악용이 맞물려 금융권 개인정보 유출과 원격 코드 실행 사건이 연쇄 발생했다. Barracuda ESG, IIS NemesIIS, VMware Tools 등 주요 솔루션의 고위험 취약점이 적극 악용되면서 랜섬웨어 갱단이 초고속으로 침투하고 배포하는 것으로 확인됐다. AI 위협 대응과 개인정보 규제 강화로 사이버 보안 투자와 컴플라이언스가 가속화되는 추세다.",
+  "keywords": [
+    "AI기반공격",
+    "금융개인정보유출",
+    "제로데이RCE",
+    "초고속랜섬웨어"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "미국 보험사 3곳 연쇄 침해 AI 공격 지목",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210331"
+    },
+    {
+      "n": 2,
+      "title": "개인정보위 2027년 AI 양자 위협 대응 R&D 182억원",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210319"
+    },
+    {
+      "n": 3,
+      "title": "우리은행 해킹 개인정보 1만4000건 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148067"
+    },
+    {
+      "n": 4,
+      "title": "구글 COPPA 위반 10억달러 과징금",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    },
+    {
+      "n": 5,
+      "title": "나이스정보통신 침해로 공주페이 622명 카드정보 유출의심",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210298"
+    },
+    {
+      "n": 6,
+      "title": "효성FMS 침해 여파로 메뉴잇 고객정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210284"
+    },
+    {
+      "n": 7,
+      "title": "SC제일은행 인터넷뱅킹 고객정보 236명 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148068"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-151754",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-154269",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-133146",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+      "n": 11,
+      "title": "Barracuda ESG 원격 코드 실행",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+      "n": 12,
+      "title": "IIS 서버 원격 코드 실행",
+      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+    },
+    {
+      "n": 13,
+      "title": "VMware Tools 인증 우회",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+    },
+    {
+      "n": 14,
+      "title": "Android, iOS 가상자산 탈취 악성코드",
+      "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker"
+    },
+    {
+      "n": 15,
+      "title": "IIS 서버 랜섬웨어 공격 단계",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-150543",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150543"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-150577",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150577"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
