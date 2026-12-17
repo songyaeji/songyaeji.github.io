@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "issue_no": 163,
+  "briefing": "2026년 12월 국내외에서 AI를 악용한 공급망 공격과 RaaS 기반 랜섬웨어 갱단 활동이 동시다발로 발생하고 있다. 국제경찰이 Akira의 1만 2천여 개 기업 피해를 적발하면서 초대형 사건들이 드러나고 있으나, 금융정보를 포함한 대규모 개인정보 유출과 소프트웨어 취약점 집중 공개로 위협이 계속 증가하고 있다. 정부는 보안특화 AI 투자로 대응 역량을 강화하고 있지만, 사이버 위협의 규모와 다양성은 더욱 심화되고 있다.",
+  "keywords": [
+    "보안AI",
+    "공급망공격",
+    "금융정보탈취",
+    "랜섬웨어RaaS",
+    "소프트웨어취약점"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "과기정통부, 2027년 보안특화 AI에 1200억원 투입",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210258"
+    },
+    {
+      "n": 2,
+      "title": "메트라이프, 미 단체보험 포털 침해 확인",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    },
+    {
+      "n": 3,
+      "title": "대형 전자금융업자 FDS 운영현황 공시 의무화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210260"
+    },
+    {
+      "n": 4,
+      "title": "제주도시가스 랜섬웨어 공격에 고객정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210250"
+    },
+    {
+      "n": 5,
+      "title": "AI 에이전트 악용 공급망 공격에 수백 조직 피해",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    },
+    {
+      "n": 6,
+      "title": "신종 랜섬웨어 Panzer에 한국기업 다수 피해",
+      "url": "https://asec.ahnlab.com/en/97153/"
+    },
+    {
+      "n": 7,
+      "title": "국제 경찰 Akira 랜섬웨어 서버 300여 개 압수",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-58704",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58704"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-76460",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76460"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-87886",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87886"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2022-32793",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2022-26771",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2025-29927",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-86934",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-58073",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2025-54249",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2025-4576",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
