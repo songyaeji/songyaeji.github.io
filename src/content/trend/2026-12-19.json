@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-19",
+  "issue_no": 165,
+  "briefing": "공급망을 통한 연쇄 침해가 1Password, Redis 등 주요 서비스의 개인정보 유출로 확산되었고, 금융·에너지 부문까지 피해가 미쳤다. 정부는 AI 시대 사이버보안 체계를 능동 방어 중심으로 전면 개편하기로 했다. Mitel MiCollab의 다중 원격코드실행 취약점이 집중 노출되어 즉각적인 대응이 급선무이다.",
+  "keywords": [
+    "공급망공격",
+    "GitHub토큰탈취",
+    "커뮤니케이션플랫폼RCE",
+    "금융정보유출",
+    "AI기반능동방어"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "정부, AI 시대 사이버보안 개인정보 체계 전면 개편",
+      "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188118"
+    },
+    {
+      "n": 2,
+      "title": "상상인플러스저축은행 개인신용정보 유출 통장비밀번호 노출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148100"
+    },
+    {
+      "n": 3,
+      "title": "금융보안원, 중소금융사 380곳 보안 지원 프로그램 본격화",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWRqLXA4ekFIVFl0ZDNHNjAyZ3RsNm43azllc0w3YUpyajM0dWVNR1Ixem11LVk2M0ZIUnJOMzYtNC02Y3FqYzhPdy1hbk11d1AxRFRHdTlQN2xCbENVTllmOUIxem5NZ3pKS0FhaF8xcGkwZC1LSjBWOExldjFmdw?oc=5"
+    },
+    {
+      "n": 4,
+      "title": "1Password 가짜 채용면접으로 고객정보 유출",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+      "n": 5,
+      "title": "Redis 개발 인프라 침해로 고객 백업 26건 유출",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    },
+    {
+      "n": 6,
+      "title": "폴란드 Orlen과 Tauron 연쇄 사이버공격",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+    },
+    {
+      "n": 7,
+      "title": "영국 22개 브랜드 열흘새 연쇄 침해",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-146888",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-146879",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-146859",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-146857",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-155117",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-155111",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-155112",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+    },
+    {
+      "n": 15,
+      "title": "SUOMIRAT 웜형 백도어 유포",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-144285",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144285"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-149932",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149932"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
