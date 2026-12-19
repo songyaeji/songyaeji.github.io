@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-20",
+  "issue_no": 166,
+  "briefing": "대규모 개인정보 유출 사건이 계속되는 가운데 인증 우회와 공급망 침투 공격으로 인한 피해가 확산되고 있다. 개발자 커뮤니티와 금융권이 동시에 표적이 되면서 보안 위협의 사각지대가 확대되는 추세다. 금감원이 AI 기반 공격 대응을 위한 실전훈련 정례화를 주문한 가운데 조직 전체 수준의 선제적 역량 강화가 불가피해 보인다.",
+  "keywords": [
+    "AI기반사이버공격",
+    "개인정보대량유출사건",
+    "인증우회공격",
+    "공급망침투",
+    "개발자타겟공격"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "금감원, 금융권에 실전 보안훈련 정례화 주문",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210362"
+    },
+    {
+      "n": 2,
+      "title": "딜로이트 미국 급여정보 침해, 38만9450명 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210370"
+    },
+    {
+      "n": 3,
+      "title": "호주 울워스, 온라인쇼핑 새해 전까지 복구 못해",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148060"
+    },
+    {
+      "n": 4,
+      "title": "저축은행중앙회 시스템 해킹 임직원정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356"
+    },
+    {
+      "n": 5,
+      "title": "가짜 메타 뮤즈 앱 5종 Facebook 계정 탈취",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+    },
+    {
+      "n": 6,
+      "title": "Quest Diagnostics 환자 245만명 정보 유출 확정",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    },
+    {
+      "n": 7,
+      "title": "GitHub 버그 리포트에 가짜 패치로 멀웨어 유포",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-152654",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+      "n": 9,
+      "title": "이메일 게이트웨이 명령 주입 취약점",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+      "n": 10,
+      "title": "브라우저 확장 사이드채널 정보 유출",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    },
+    {
+      "n": 11,
+      "title": "ICSA-26-351-06 라우터 원격 코드실행 취약점",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+    },
+    {
+      "n": 12,
+      "title": "리눅스 백도어 신규 변종 발견",
+      "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/"
+    },
+    {
+      "n": 13,
+      "title": "ICSMA-26-351-01 메모리 누수 및 서비스 거부 취약점",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-129697",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129697"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-80138",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80138"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-80235",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80235"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-80203",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80203"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
