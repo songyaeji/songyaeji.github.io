@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-21",
+  "issue_no": 167,
+  "briefing": "AI/LLM 프록시와 플랫폼의 RCE·권한탈취·API 키 노출 취약점이 대거 공개되었다. 동시에 금융권은 majica 개인정보 75만건 유출과 양자컴퓨터·AI 공격 위협에 대응해야 한다. 금융권의 복원력 중심 보안체계 전환과 양자내성 암호 도입이 시급하다.",
+  "keywords": [
+    "AI서비스RCE",
+    "개인정보유출사고",
+    "API키탈취",
+    "양자내성암호",
+    "제로클릭익스플로잇"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "금융위 양자컴퓨터 위협 금융권 공동대응 추진",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQMU9iclU2b0lPdC1yUEc1d19sMDFGWjhmQnJHdVBzQmthTDctWm80UktHSEM1eUs2YWh3eFJHb0NkNW9IRHdEZno5cnIxYnZZQnlTQlBfU2xDaXBLNnRSTNIBeEFVX3lxTE5NOEczb3Z6aUMxbzZ1ZzFuQjF5VmtMb1ktUElMbF94b2ZIc18zUERhYzZKMVFmRG4yMmVXbDFKejhNWmtjVmtfakR1Y1dhVEYtNHlYUzZtOW9sZVB6MWh3bVI0aEdMMHQwWmxFajk1NEg3VWVraXBFVA?oc=5"
+    },
+    {
+      "n": 2,
+      "title": "금융보안원 AI공격 금융권 약한 고리 집중공략",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xUXV5aXFzclh2cTR6c3FUY095d2NNaC0xX05yM2E3MjdQeEthek9nY0RUbFpDWkJZM0VvT1NSTDVZQl9DN1g4c1o3cVpUMjhXZUcxNFpzZmMzdk1XUlpNX2tB?oc=5"
+    },
+    {
+      "n": 3,
+      "title": "일본 돈키호테 majica 해킹 개인정보 75만건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210379"
+    },
+    {
+      "n": 4,
+      "title": "Node.js JSON.parse 원격코드실행",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    },
+    {
+      "n": 5,
+      "title": "CVE-2026-138442",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+      "n": 6,
+      "title": "AI 비서 피클 금융문서 평문저장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357"
+    },
+    {
+      "n": 7,
+      "title": "라이트LLM 프록시 다중 고위험 취약점",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384"
+    },
+    {
+      "n": 8,
+      "title": "Linux ksmbd 메모리 UAF",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+    },
+    {
+      "n": 9,
+      "title": "Acronis cPanel 권한상승",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    },
+    {
+      "n": 10,
+      "title": "SonicWall SMA1000 인증우회",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    },
+    {
+      "n": 11,
+      "title": "Candiru WeChat 제로클릭 익스플로잇",
+      "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
+    },
+    {
+      "n": 12,
+      "title": "LiteLLM 프록시 관리자 권한 탈취",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-155980",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg"
+  ]
+}
