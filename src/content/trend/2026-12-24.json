@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-24",
+  "issue_no": 170,
+  "briefing": "한국은행과 Microsoft가 AI 기반 암호 위협과 양자컴퓨터의 암호체계 무력화에 대응하기 위해 양자내성암호(PQC) 전환을 가속화하고 있다. 카드결제 대행사, 전자상거래 플랫폼, 회계 소프트웨어 등을 통한 공급망 공격으로 개인정보 유출과 카드정보 탈취가 계속 일어나고 있다. 라우터와 VoIP 등 네트워크 기기의 중대 취약점이 집중 공개되면서 보안 패치 적용의 긴급성이 높아지고 있다.",
+  "keywords": [
+    "AI암호위협",
+    "PQC",
+    "공급망공격",
+    "카드스키머",
+    "인증우회"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "한은 AI발 암호위협 경고하며 PQC 전환 주문",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148207"
+    },
+    {
+      "n": 2,
+      "title": "한국신용카드결제 SmartRPA 침해로 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148203"
+    },
+    {
+      "n": 3,
+      "title": "Yotpo 침해 여파로 Casio 135만명 정보 유출",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+      "n": 4,
+      "title": "QuickFetch, 공급망 공격으로 카드정보 탈취",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    },
+    {
+      "n": 5,
+      "title": "Microsoft, 양자내성암호 전환 2년 앞당겨",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148121"
+    },
+    {
+      "n": 6,
+      "title": "Cegid 침해, 고객 은행계좌 테스트 시도",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+    },
+    {
+      "n": 7,
+      "title": "한수원 1만7천명, 산업인력공단 8만명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210385"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-156442",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-144980",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    {
+      "n": 10,
+      "title": "WhatsApp 세션 탈취 악성코드",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-158535",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-158537",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-158912",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158912"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-158921",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-158923",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158923"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-158539",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-158540",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
