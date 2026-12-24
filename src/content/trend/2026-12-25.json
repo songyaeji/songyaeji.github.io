@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-25",
+  "issue_no": 171,
+  "briefing": "한국 금융권 및 주요 기업에서 콴다 12만명, 은행연합회 5만9천명 등 대규모 개인정보 유출 사건이 계속 발생했다. 커리어넷 건라 랜섬웨어 침해가 확인되는 한편 금융보안원은 AI 중심의 보안 고도화를 추진 중이다. 오픈소스 인프라(PHP, Traffic Server, OpenWrt)의 치명적 취약점과 AI 모델 공급망 악용도 동시에 위협이 되고 있다.",
+  "keywords": [
+    "개인정보유출사고",
+    "금융AI보안고도화",
+    "건라랜섬웨어",
+    "오픈소스인프라RCE",
+    "AI모델악용"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "금융보안원, AI 대응 보안수준진단 고도화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210472"
+    },
+    {
+      "n": 2,
+      "title": "콴다 개인정보 유출, 피해 12만명대로 확대",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148230"
+    },
+    {
+      "n": 3,
+      "title": "커리어넷, 랜섬웨어 침해 개인정보 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494"
+    },
+    {
+      "n": 4,
+      "title": "금융보안원, AI 금융규제 하반기 보고서 발간",
+      "url": "https://www.fsec.or.kr/bbs/detail?menuNo=242&bbsNo=12163"
+    },
+    {
+      "n": 5,
+      "title": "은행연합회 해킹, 대출모집인 5만9천명 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148227"
+    },
+    {
+      "n": 6,
+      "title": "싱가포르 NHG Health, 110만명 정보유출",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    },
+    {
+      "n": 7,
+      "title": "프랑스 내무부 해킹으로 경찰 파일 수십 건 유출",
+      "url": "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-67279",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67279"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-65660",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65660"
+    },
+    {
+      "n": 10,
+      "title": "AI Platform 제로데이 실제 악용",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+      "n": 11,
+      "title": "PHP 다수 취약점, 5건 치명적",
+      "url": "https://asec.ahnlab.com/en/97277/"
+    },
+    {
+      "n": 12,
+      "title": "DNSSEC 캐시 검증 우회",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+    },
+    {
+      "n": 13,
+      "title": "Hugging Face 악성 모델 유포",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "n": 14,
+      "title": "Traffic Server 보호자원 노출",
+      "url": "https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html"
+    },
+    {
+      "n": 15,
+      "title": "라우터 웹인터페이스 루트 권한 탈취",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-159152",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-159443",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
