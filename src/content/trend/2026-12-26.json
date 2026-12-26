@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-26",
+  "issue_no": 172,
+  "briefing": "개발 공급망 전 영역(AI 모델, 오픈소스 프로젝트, 소프트웨어 패키지)을 대상으로 한 공격이 동시다발로 적발됐다. APT 그룹들의 백도어 재작성과 개발·운영 도구의 원격실행 취약점이 증가하며 2026년 말 사이버 위협이 고조되고 있다.",
+  "keywords": [
+    "AI모델공급망침해",
+    "오픈소스키유출",
+    "APT백도어",
+    "암호화거래소도난",
+    "개발도구RCE"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "Coinbase 입금 버그로 8500만달러 도난",
+      "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+    },
+    {
+      "n": 2,
+      "title": "INTERPOL 국제공조작전으로 사기범 5760명 적발",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    },
+    {
+      "n": 3,
+      "title": "청와대 국가안보실 연말연시 사이버 비상대응 발표",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148244"
+    },
+    {
+      "n": 4,
+      "title": "Eclipse Adoptium 키 유출로 다운로드 링크 변조",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+      "n": 5,
+      "title": "이탈리아 결제사 Nexi 카드정보와 CVV 유출",
+      "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
+    },
+    {
+      "n": 6,
+      "title": "Lazarus BLINDINGCAN 재작성판으로 일본 공격",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    },
+    {
+      "n": 7,
+      "title": "실버폭스 텔레그램 피싱으로 밸리 RAT 유포 확대",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210451"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-87902",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87902"
+    },
+    {
+      "n": 9,
+      "title": "Debian anacron 패키지 백도어 삽입",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+      "n": 10,
+      "title": "DNS 리졸버 DNSSEC 검증우회",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    },
+    {
+      "n": 11,
+      "title": "AI 모델 pickle 역직렬화 실행",
+      "url": "https://securelist.com/python-pickle-exploitation/122317/"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-159640",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-159612",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159612"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-108172",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108172"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-159629",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159629"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-40035",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40035"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-72748",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72748"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
