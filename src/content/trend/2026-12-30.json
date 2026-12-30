@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-30",
+  "issue_no": 176,
+  "briefing": "금융기관 침해 감지 후 대응 미흡, 클라우드 플랫폼과 오픈소스 인프라의 제로데이 취약점 활용, AI 에이전트의 인증 우회 RCE 등 복합적 위협으로 대규모 데이터 유출과 서비스 중단이 발생했다. 금융기관, 교육 시스템, 은행 온라인 서비스 등이 광범위하게 영향받으면서 주요 인프라 보안의 중요성이 대두됐다.",
+  "keywords": [
+    "금융기관개인정보유출",
+    "클라우드플랫폼제로데이",
+    "오픈소스인프라침해",
+    "AI에이전트RCE",
+    "광범위서비스중단"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "우리은행 해킹 사전감지 12시간 전에도 못막아",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0UnlmVE5LLXNEcWRNZ29TeHNHNjRQcTlNbkc0UmQtOWp1enVVSHBtWnJfWVI5MTFrQ2ZXRHBJeVpkcG9EbXFHRVphSnY2clZ5WU9yOTZPNjBWdlZIZllJQS1ROVhLNUxyNVBEUU56SzhMRV9sdkZwSmJB?oc=5"
+    },
+    {
+      "n": 2,
+      "title": "Ansible Galaxy 해킹으로 관리자 자격정보 유출",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
+    {
+      "n": 3,
+      "title": "Citrix 클라우드 침해로 기기관리 자격정보 노출",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+    },
+    {
+      "n": 4,
+      "title": "블랙보드 LMS 보안 사고로 전 세계 서비스 중단",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148263"
+    },
+    {
+      "n": 5,
+      "title": "연세대 재침해, 랜섬웨어 조직 420GB 탈취 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210515"
+    },
+    {
+      "n": 6,
+      "title": "과기정통부 교육부, 학교 생성형 AI 가이드 발표",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148311"
+    },
+    {
+      "n": 7,
+      "title": "네덜란드 은행 3곳 사이버위협에 온라인 서비스 중단",
+      "url": "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-52728",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2020-15175",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-149358",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-76504",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76504"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-81735",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+      "n": 13,
+      "title": "PaperCut NG/MF 제로데이 취약점",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    },
+    {
+      "n": 14,
+      "title": "HaloPSA 제로데이 취약점",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+      "n": 15,
+      "title": "Starlink 단말 운영체제 권한 취약점",
+      "url": "https://therecord.media/starlink-hack-vienna-students"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-149378",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149378"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-161531",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
