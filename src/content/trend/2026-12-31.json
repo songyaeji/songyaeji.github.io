@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-31",
+  "issue_no": 177,
+  "briefing": "국가 보안 거버넌스 개편과 양자내성암호 목표 단축(2031년)으로 정부 차원의 사이버 위기 대응이 강화되고 있다. AI 에이전트 급속 확산(50배 증가)에 따른 개인정보 보호 가이드와 금융권 실시간 공격정보 공유 체계 구축이 이루어졌다. 한편 Apache 재단 내부 침해, 엔터프라이즈 소프트웨어의 명령 실행 취약점, 우리은행 대응 지연 등이 적극 악용되면서 조직 차원의 탐지·신고·대응 절차 개선이 시급해 보인다.",
+  "keywords": [
+    "AI에이전트",
+    "양자내성암호",
+    "개인정보유출",
+    "자격증명탈취",
+    "RCE취약점"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "정부, 금융,통신,공공 핵심시스템 3천여개 보안점검",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210614"
+    },
+    {
+      "n": 2,
+      "title": "개인정보위 공공기관 AI 에이전트 전화상담 긴급 가이드",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210617"
+    },
+    {
+      "n": 3,
+      "title": "정부, 사이버안보 컨트롤타워 국무총리실 산하 추진",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148369"
+    },
+    {
+      "n": 4,
+      "title": "우리은행 유출 인지 이틀 지나 개보위 보고",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDbEo4bXZxUGVLY1NSX3pCRzJnS2JSLTBpTkpleFlDM2RPQU9WcHFvRmpuRG1Pd2VUcmxJRzJqZjNaSXJzczVxekNLVzExZGRaTnpKcXNtSjBvRkI5NFNKREM5ejNNX3JEMkhv?oc=5"
+    },
+    {
+      "n": 5,
+      "title": "금융권 공격정보 실시간 공유, 대형사 52곳부터",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuMmRYcHcyUUNBVkVWejNfSFlQMXNqVWVWUVdQdGlLSF9hM0J3dTJkY0Z3Y3pOY3JCSHlUQ1ZaMWg3dlY1a2VqdEJsVktmNGpMQnNaMjRUTlYyREpBczR3NDVB?oc=5"
+    },
+    {
+      "n": 6,
+      "title": "NCSC, 양자암호 이행 2031년 시한 재확인",
+      "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+    },
+    {
+      "n": 7,
+      "title": "Apache재단 내부 침해로 자격증명 전면 초기화",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-107105",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-149566",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+    },
+    {
+      "n": 10,
+      "title": "CVE-2026-13403",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-94182",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-160616",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-160618",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-160619",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-162121",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162121"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
