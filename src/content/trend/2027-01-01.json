@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-01",
+  "issue_no": 178,
+  "briefing": "AI 기업 겨냥 고도화된 사이버공격이 심화하고 대규모 개인정보 유출 사건이 연쇄 발생하고 있다. NSA 등 국제 보안 기관이 양자내성암호 전환을 촉구하는 등 2027년은 기술 기반 선제적 보안 강화가 필수 과제로 떠올랐다.",
+  "keywords": [
+    "AI모델탈취",
+    "연쇄개인정보유출",
+    "양자내성암호",
+    "AI기반사이버공격",
+    "IoT명령어인젝션"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "구글 이어 앤트로픽도 해킹 표적",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148381"
+    },
+    {
+      "n": 2,
+      "title": "LG AI연구원까지 개인정보 유출 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634"
+    },
+    {
+      "n": 3,
+      "title": "NSA, 취약 암호 알고리즘 PQC 전환 촉구",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148380"
+    },
+    {
+      "n": 4,
+      "title": "ZeroTier 침해, 사용자에 네트워크 재설정 권고",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
+    {
+      "n": 5,
+      "title": "유럽 18개 은행, 사이버공격 우려로 서비스 제한",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+      "n": 6,
+      "title": "나이트폴 CEO 침해 인정, 싱가포르도 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210627"
+    },
+    {
+      "n": 7,
+      "title": "Vail Resorts 침해로 게스트 890만명 정보 유출",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    },
+    {
+      "n": 8,
+      "title": "CVE-2026-104286",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104286"
+    },
+    {
+      "n": 9,
+      "title": "CVE-2026-102490",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102490"
+    },
+    {
+      "n": 10,
+      "title": "GitHub Actions 워크플로우 변조",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    },
+    {
+      "n": 11,
+      "title": "CVE-2026-162635",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162635"
+    },
+    {
+      "n": 12,
+      "title": "CVE-2026-162739",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162739"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-162740",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162740"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-162960",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-162750",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162750"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-162950",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162950"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2022-51038",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51038"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
