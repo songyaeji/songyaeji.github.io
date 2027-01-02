@@ -1,0 +1,121 @@
+{
+  "date": "2027-01-02",
+  "issue_no": 179,
+  "briefing": "AI 에이전트의 금융 도입이 추진되는 가운데 자동거래 부정과 공급망 악용 위험이 동시에 노출되었다. 삼성·CU 대규모 개인정보 유출 사건이 계속되는 속에서 주민번호·CI 분리 의무화 등 규제 강화와 AI 모델 학습 개인정보 활용 특례라는 모순이 공존하고 있다. 커널·앱·공유기 광범위한 취약점과 원격 공격 가능성이 동시에 확대되고 있다.",
+  "keywords": [
+    "AI에이전트",
+    "개인정보유출사고",
+    "공급망공격",
+    "원격코드실행",
+    "커널취약점"
+  ],
+  "links": [
+    {
+      "n": 1,
+      "title": "하이플록 삼성 탈취자료 일부 다크웹 공개",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210593"
+    },
+    {
+      "n": 2,
+      "title": "금융위 AI 에이전트 1분기부터 실증 추진",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53cnhNamNoSWxnUTlBWFVDVHdWaFpaNlhtUEFESFR1QWI4Y2tjdDRENnlDOGtiZjFaRzdlZ2tuTVJzMVliQ0RhSEdTNm5vRXgxNkh3eUp1N2I1b1h4N2hvbkFNT3JhWnNx?oc=5"
+    },
+    {
+      "n": 3,
+      "title": "금융보안원 AI 자동거래 위협 경고 발표",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10OGE4Mzk5dkVZa0FBaTBDVTZMZkVCOFpnRVdEcjFWaVp6VzVNZE9VRUZzcHJoNk1TaW5HNFo4UGVXTnZRa050elJ3Zzg5ODVGUE92d1o4X0tTZw?oc=5"
+    },
+    {
+      "n": 4,
+      "title": "ProjectDiscovery AI가 코드에 악성코드 삽입",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    },
+    {
+      "n": 5,
+      "title": "CU 점주, 근무자 4만8469명 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210596"
+    },
+    {
+      "n": 6,
+      "title": "2027년 주민번호, CI 분리보관 의무화",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5INWF0dm1SR3V1RVdxUW82U01INzE0WGFQbG9tdFplYVZtUVRucDRCQmxIY0g1MDRWeDdfTDlQYjFfeC1xbGtSX1ZZNm1VaWlPbDdQUGo4UExRanRxbHEzT21rOHlGQdIBakFVX3lxTFBXaUhMYVRwb3FPdVktYUJwQjJfNVBKUlNXU2c0M1VadzNOZk5rSHpta1JHX3NpdFNrU3BtN256R3cwRzdtRnVJZDA4WWlJVmN5Qk02ZTVYQXFPUFVhLUNpQlI4LU5fWXcxSlE?oc=5"
+    },
+    {
+      "n": 7,
+      "title": "AI 학습용 개인정보 활용 특례 2027년 3월 시행",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RUlZDT0lqTDBCclM5Rk14Skd5d3NmbnNtRGdjMVJ0NHJsdnd6akNHa3pRUlJqV2o3RjRHSXRaanBTQkdhMWZyaEVIZWRGY19UZ3R1ektTN0owN21jbnV5Z3lzMUJKRjDSAWxBVV95cUxNck54TWQ0Z0VLM1ZGamJvZ3UxU1luaDBXY2ZOdGhnVW9ZQ1VtWEVKd0RUWlNjeUNfNldfZmoxYnVCb0VUekJreU15cW9SNklUOGp2WWJicTB0eTRUaEkySV9QZXo2dUtraXZNRmw?oc=5"
+    },
+    {
+      "n": 8,
+      "title": "Linux 커널 IPv6 방화벽 우회 취약점",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    },
+    {
+      "n": 9,
+      "title": "iOS 익스플로잇 킷 세션 쿠키 탈취",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+      "n": 10,
+      "title": "glibc 로컬 권한 상승 취약점",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    },
+    {
+      "n": 11,
+      "title": "Starlink 위성접시 원격 제어 취약점",
+      "url": "https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html"
+    },
+    {
+      "n": 12,
+      "title": "Vim 파일 열기 명령 실행 취약점",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    },
+    {
+      "n": 13,
+      "title": "CVE-2026-163802",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163802"
+    },
+    {
+      "n": 14,
+      "title": "CVE-2026-160013",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013"
+    },
+    {
+      "n": 15,
+      "title": "CVE-2026-163799",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799"
+    },
+    {
+      "n": 16,
+      "title": "CVE-2026-163740",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740"
+    },
+    {
+      "n": 17,
+      "title": "CVE-2026-156884",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156884"
+    }
+  ],
+  "cards": [
+    "card_01.png",
+    "card_02.png",
+    "card_03.png",
+    "card_04.png",
+    "card_05.png",
+    "card_06.png",
+    "card_07.png",
+    "card_08.png",
+    "card_09.png"
+  ],
+  "cards_jpg": [
+    "card_01.jpg",
+    "card_02.jpg",
+    "card_03.jpg",
+    "card_04.jpg",
+    "card_05.jpg",
+    "card_06.jpg",
+    "card_07.jpg",
+    "card_08.jpg",
+    "card_09.jpg"
+  ]
+}
